@@ -10,8 +10,13 @@ jobs:
   task2:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Task 2"
+      - run: echo "Task 2"; exit 1
   task3:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Task 3"
+  diegimas:
+    needs: [task1, task2, task3]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Idiegta"

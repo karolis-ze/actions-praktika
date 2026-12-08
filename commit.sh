@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+#set -euo pipeline
+
 # Parodyti pakeitimus
 git status
 
