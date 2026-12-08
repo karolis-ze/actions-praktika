@@ -5,7 +5,7 @@ on:
 
 jobs:
   info:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     steps:
       - name: Run info commands
         run: whoami; pwd; ls -la;
