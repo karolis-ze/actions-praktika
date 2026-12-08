@@ -1,7 +1,8 @@
 ---
 name: info
-on:
-  push
+"on":
+  push:
+  workflow-dispatch:
 
 jobs:
   info:
