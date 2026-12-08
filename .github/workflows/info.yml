@@ -1,11 +1,13 @@
-name: Info
-
-on:
-  push:
+---
+name: info
+"on": push
 
 jobs:
   info:
     runs-on: macos-latest
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
       - name: Run info commands
         run: whoami; pwd; ls -la;
