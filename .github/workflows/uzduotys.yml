@@ -1,5 +1,6 @@
+---
 name: Uzduotys
-on: push
+"on": push
 
 jobs:
  darbas:
