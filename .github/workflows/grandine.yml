@@ -8,7 +8,7 @@ jobs:
   testai:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Testas 1"
+      - run: echo "Testas 1"; exit 1
 
   surinkimas:
     runs-on: ubuntu-latest
