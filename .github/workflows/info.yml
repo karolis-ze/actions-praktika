@@ -1,6 +1,7 @@
 ---
 name: info
-"on": push
+on:
+  push
 
 jobs:
   info:
