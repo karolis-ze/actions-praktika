@@ -1,26 +1,28 @@
 #!/usr/bin/env bash
 
+# Parodyti pakeitimus
 git status
 
-read -r -p "Ar testi ir isiuti pakeitimus i Github?  (taip/ne): " ats >&2
+# Patikrinti ar yra pakeitimų
+if [[ -z "$(git status --porcelain)" ]]; then
+  echo "Nėra pakeitimų."
+  exit 0
+fi
 
-case "$ats" in
-	taip|TAIP|t|T)
-	  read -r -p "Iveskite commit zinute: " msg >&2
-	  if  [ -z "msg" ]; then
-	    echo "Klaida: commit zinute negali buti tuscia!"
-	    exit 1
-	  fi
-	  git add .
-	  git commit -m "$msg"
-	  git push
-	  ;;
-	  ne|NE|n|N)
-	    echo "Viso gero"
-	    exit 1
-	    ;;
-	  *)
-	    echo "Klaida! nesupratau atsakymo!"
-	    exit 1
-	    ;;
-esac
+# Ar norime tęsti?
+read -r -p "Ar tęsti? (taip/ne): " atsakymas
+
+# Jei atsakymas ne "taip", sustok
+if [[ "$atsakymas" != "taip" ]]; then
+  echo "Sustabdyta"
+  exit 0
+fi
+
+# Paprašyti įrašyti žinutę
+commit_message=$1
+if [[ -z "$commit_message" ]]; then
+  read -r -p "Įrašyk commit žinutę: " commit_message
+fi
+
+# Pridėk atnaujinimus ir išsiųsk pakeitimus
+git add . && git commit -m "$commit_message" && git push
