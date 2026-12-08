@@ -1,0 +1,9 @@
+name: Skriptas
+on: push
+
+jobs:
+  task1:
+    runs-on: ubunti=latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./failai/uzduotys/task1.sh
