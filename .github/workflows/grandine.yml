@@ -1,0 +1,23 @@
+---
+name: Grandine
+
+"on":
+  push:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Testas 1"
+
+  surinkimas:
+    runs-on: ubuntu-latest
+    needs: testai
+    steps:
+      - run: echo "Surinkimas 2"
+
+  diegimas:
+    runs-on: ubuntu-latest
+    needs: surinkimas
+    steps:
+      - run: echo "Diegimas 3"
