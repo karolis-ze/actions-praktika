@@ -11,5 +11,5 @@ jobs:
         run: ./prekes/prekes-testas.sh
         working-directory: failai
       - name: Paleidziam vaisiu testa
-        run: ./prekes/prekes-testas.sh
+        run: ./vaisiai/vaisiai-testas.sh
         working-directory: failai
