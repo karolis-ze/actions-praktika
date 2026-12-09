@@ -8,5 +8,4 @@ jobs:
       - name: Parsisiųsti repozitoriją
         uses: actions/checkout@v6
       - name: Paleidziam testa tikrinimui
-        run: ./failo-patikra-testas.sh
-        working-directory: failai
+        run: ./failai/failo-patikra-testas.sh
