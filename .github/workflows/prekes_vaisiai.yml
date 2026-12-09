@@ -1,0 +1,15 @@
+name: CI patikros
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+      - name: Paleidziam prekes testa
+        run: ./prekes/prekes-testas.sh
+        working-directory: failai
+      - name: Paleidziam vaisiu testa
+        run: ./prekes/prekes-testas.sh
+        working-directory: failai
