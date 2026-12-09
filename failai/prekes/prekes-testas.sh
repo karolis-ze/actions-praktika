@@ -3,7 +3,7 @@
 #. ./prekes.sh | exit 1
 
 #echo "Testas: $?"
-S=./prekes.sh
+S=prekes.sh
 PASS=0
 FAIL=0
 
