@@ -1,4 +1,4 @@
-name: CI patikros
+name: Failo patikra
 on: push
 
 jobs:
