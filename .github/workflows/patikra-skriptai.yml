@@ -1,0 +1,15 @@
+name: Skriptu patikra
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+      - name: Paleidziam labukas su argumentu Aiste
+        run: ./failai/nauja-praktika/labukas.sh Aiste
+      - name: Paleidziam projektas.sh su pilnu keliu
+        run: ./failai/nauja-praktika/projektas.sh failai/nauja-praktika/projektas
+      - name: Pabaigiam skriptu tikrinimus
+        run: echo "Skriptu patikrinimas baigtas"
