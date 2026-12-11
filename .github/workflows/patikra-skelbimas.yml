@@ -1,4 +1,4 @@
-name: Patikra skelbimas
+name: Patikros skelbimas
 on: push
 
 jobs:
@@ -6,5 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pradedu patikras
+        run: echo "Pradedu patikras"
+      - name: Katalogas ir failai
         run: pwd; ls -la;
       - name: Patikros baigtos
+        run: echo "Patikros baigtos"
