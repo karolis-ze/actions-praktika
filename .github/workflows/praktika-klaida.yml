@@ -1,0 +1,21 @@
+---
+name: Grandine
+
+"on":
+  push:
+
+jobs:
+  pirmas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Pirmas zingsnis";
+
+  tikrinama:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Surinkimas 2"; exit 1
+
+  diegimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Trecias zingsnis"
