@@ -12,7 +12,7 @@ if [ "$OUT" == $'Failas yra' ] && [ $KODAS -eq 0 ]; then
 	echo  "✅ README.md yra kodas: $KODAS"
 	PASS=$((PASS + 1))
 else
-	echo "isvestis nesutapo"
+	echo "❌ isvestis nesutapo"
 	FAIL=$((FAIL + 1))
 fi
 
@@ -20,8 +20,7 @@ OUT=$("$S" test.txt 2>/dev/null)
 KODAS=$?
 
 if [[ "$OUT" == "Failo nera" ]]; then
-	echo "Nurodyto failo nera" >&2
-	echo "✅ Nurodyto failo nėra (kodas 1)"
+	echo "✅ Nurodyto failo nera" >&2
   		PASS=$((PASS + 1))
 else
  	 echo "❌ Neegzistuojančio failo patikra nepavyko: $KODAS"
