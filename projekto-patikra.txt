@@ -1,0 +1,159 @@
+patikros	Set up job	﻿2026-12-11T10:35:33.7482362Z Current runner version: '2.338.2'
+patikros	Set up job	2026-12-11T10:35:33.7509588Z ##[group]Runner Image Provisioner
+patikros	Set up job	2026-12-11T10:35:33.7510519Z Hosted Compute Agent
+patikros	Set up job	2026-12-11T10:35:33.7511023Z Version: 20261111.635
+patikros	Set up job	2026-12-11T10:35:33.7511681Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+patikros	Set up job	2026-12-11T10:35:33.7512292Z Build Date: 2026-11-11T01:49:01Z
+patikros	Set up job	2026-12-11T10:35:33.7512845Z Worker ID: {6ec6e394-cf71-4f19-9b78-04c8dc4eedeb}
+patikros	Set up job	2026-12-11T10:35:33.7513480Z Region: westus2
+patikros	Set up job	2026-12-11T10:35:33.7513977Z Cloud: Azure
+patikros	Set up job	2026-12-11T10:35:33.7514448Z ##[endgroup]
+patikros	Set up job	2026-12-11T10:35:33.7515637Z ##[group]Operating System
+patikros	Set up job	2026-12-11T10:35:33.7516170Z Ubuntu
+patikros	Set up job	2026-12-11T10:35:33.7516673Z 26.04.1
+patikros	Set up job	2026-12-11T10:35:33.7517112Z LTS
+patikros	Set up job	2026-12-11T10:35:33.7517825Z ##[endgroup]
+patikros	Set up job	2026-12-11T10:35:33.7518304Z ##[group]Runner Image
+patikros	Set up job	2026-12-11T10:35:33.7518819Z Image: ubuntu-26.04
+patikros	Set up job	2026-12-11T10:35:33.7519345Z Version: 20261129.15.1
+patikros	Set up job	2026-12-11T10:35:33.7520270Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+patikros	Set up job	2026-12-11T10:35:33.7521799Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+patikros	Set up job	2026-12-11T10:35:33.7522578Z ##[endgroup]
+patikros	Set up job	2026-12-11T10:35:33.7523610Z ##[group]GITHUB_TOKEN Permissions
+patikros	Set up job	2026-12-11T10:35:33.7525532Z Contents: read
+patikros	Set up job	2026-12-11T10:35:33.7526129Z Metadata: read
+patikros	Set up job	2026-12-11T10:35:33.7526607Z Packages: read
+patikros	Set up job	2026-12-11T10:35:33.7527057Z ##[endgroup]
+patikros	Set up job	2026-12-11T10:35:33.7529514Z Secret source: Actions
+patikros	Set up job	2026-12-11T10:35:33.7530360Z Cache mode: write
+patikros	Set up job	2026-12-11T10:35:33.7531388Z Prepare workflow directory
+patikros	Set up job	2026-12-11T10:35:33.7839158Z Prepare all required actions
+patikros	Set up job	2026-12-11T10:35:33.7906570Z Getting action download info
+patikros	Set up job	2026-12-11T10:35:34.2129942Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+patikros	Set up job	2026-12-11T10:35:35.0920761Z Complete job name: patikros
+patikros	Parsisiųsti repozitoriją	﻿2026-12-11T10:35:35.1964619Z ##[group]Run actions/checkout@v6
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1966045Z with:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1966873Z   repository: karolis-ze/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1975457Z   token: ***
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1976239Z   ssh-strict: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1977056Z   ssh-user: git
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1977977Z   persist-credentials: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1978886Z   clean: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1979709Z   sparse-checkout-cone-mode: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1980672Z   fetch-depth: 1
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1981462Z   fetch-tags: false
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1982274Z   show-progress: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1983093Z   lfs: false
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1983869Z   submodules: false
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1984697Z   set-safe-directory: true
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1985632Z   allow-unsafe-pr-checkout: false
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:35.1986796Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0598827Z Syncing repository: karolis-ze/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0600362Z ##[group]Getting Git version info
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0600766Z Working directory is '/home/runner/work/actions-praktika/actions-praktika'
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0601674Z [command]/usr/bin/git version
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0628372Z git version 2.56.1
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0654515Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0665059Z Temporarily overriding HOME='/home/runner/work/_temp/7c127f52-c084-4255-a3cd-f3046965f444' before making global git config changes
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0666270Z Adding repository directory to the temporary git global config as a safe directory
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0671625Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0742071Z Deleting the contents of '/home/runner/work/actions-praktika/actions-praktika'
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0748400Z ##[group]Determining repository object format
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0751588Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0758797Z ##[group]Initializing the repository
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.0759922Z [command]/usr/bin/git init /home/runner/work/actions-praktika/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1026740Z hint: Using 'master' as the name for the initial branch. This default branch name
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1028834Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1029547Z hint: to use in all of your new repositories, which will suppress this warning,
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1030057Z hint: call:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1030383Z hint:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1030839Z hint: 	git config --global init.defaultBranch <name>
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1031272Z hint:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1031740Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1032775Z hint: 'development'. The just-created branch can be renamed via this command:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1034153Z hint:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1034593Z hint: 	git branch -m <name>
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1035272Z hint:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1036056Z hint: Disable this message with "git config set advice.defaultBranchName false"
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1037612Z Initialized empty Git repository in /home/runner/work/actions-praktika/actions-praktika/.git/
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1048574Z [command]/usr/bin/git remote add origin https://github.com/karolis-ze/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1115870Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1116793Z ##[group]Disabling automatic garbage collection
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1119283Z [command]/usr/bin/git config --local gc.auto 0
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1166770Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1168109Z ##[group]Setting up auth
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1168750Z Removing SSH command configuration
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1174655Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1216588Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1665974Z Removing HTTP extra header
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1673299Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1712669Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1991839Z Removing includeIf entries pointing to credentials config files
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.1999841Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2068834Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2374183Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2419819Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2458640Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2855291Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.2959206Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.3005304Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.3005843Z ##[group]Fetching the repository
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.3015367Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4c101c5133a4312ae4d1487f16d8035357e90050:refs/remotes/origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.5947109Z From https://github.com/karolis-ze/actions-praktika
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.5948419Z  * [new ref]         4c101c5133a4312ae4d1487f16d8035357e90050 -> origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.5962425Z [command]/usr/bin/git branch --list --remote origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.5994854Z   origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6005564Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6033447Z 4c101c5133a4312ae4d1487f16d8035357e90050
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6049289Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6050164Z ##[group]Determining the checkout info
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6050995Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6051457Z [command]/usr/bin/git sparse-checkout disable
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6104576Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6139420Z ##[group]Checking out the ref
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6143935Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6222592Z Switched to a new branch 'main'
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6227251Z branch 'main' set up to track 'origin/main'.
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6235293Z ##[endgroup]
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6284367Z [command]/usr/bin/git log -1 --format=%H
+patikros	Parsisiųsti repozitoriją	2026-12-11T10:35:36.6314595Z 4c101c5133a4312ae4d1487f16d8035357e90050
+patikros	Paleidziam testa tikrinimui	﻿2026-12-11T10:35:36.6551462Z ##[group]Run ./projekto-tikrinimas-testas.sh
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6551985Z ^[[36;1m./projekto-tikrinimas-testas.sh^[[0m
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6587766Z shell: /usr/bin/bash -e {0}
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6588143Z ##[endgroup]
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6759292Z ✅ patikra pavyko
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6805295Z ✅ Nurodyto katalogoo nera
+patikros	Paleidziam testa tikrinimui	2026-12-11T10:35:36.6805699Z Rezultatas: 2 / 2
+patikros	Post Parsisiųsti repozitoriją	﻿2026-12-11T10:35:36.6929411Z Post job cleanup.
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7756925Z [command]/usr/bin/git version
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7804431Z git version 2.56.1
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7847984Z Temporarily overriding HOME='/home/runner/work/_temp/6e9f5d9f-ef97-4865-8f43-94b7f2bd7c9c' before making global git config changes
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7849083Z Adding repository directory to the temporary git global config as a safe directory
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7853479Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7896919Z Removing SSH command configuration
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7904884Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.7949060Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8260830Z Removing HTTP extra header
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8268193Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8314232Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8640164Z Removing includeIf entries pointing to credentials config files
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8649287Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8690944Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8692383Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8693283Z includeif.gitdir:/github/workspace/.git.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8694066Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8702739Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8732547Z /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8748483Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8803631Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8834643Z /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8850459Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8892590Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8918927Z /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8938016Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8966922Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.8992032Z /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.9000069Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.9039913Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+patikros	Post Parsisiųsti repozitoriją	2026-12-11T10:35:36.9367965Z Removing credentials config '/home/runner/work/_temp/git-credentials-25ca9dc9-6238-42f9-8471-5ed754881400.config'
+patikros	Complete job	﻿2026-12-11T10:35:36.9640220Z Cleaning up orphan processes

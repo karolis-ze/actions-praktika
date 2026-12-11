@@ -10,7 +10,7 @@ if [[ "$KODAS" -eq 0 ]]; then
   echo "✅ patikra pavyko"
   PASS=$((PASS + 1))
 else
-  echo "❌ patikra nepavyko (kodas: $KODAS)"
+  echo "❌ patikra nepavyko (kodas: $KODAS"
   FAIL=$((FAIL +1))
   exit 1
 fi
@@ -20,7 +20,7 @@ KODAS=0
 ./projekto-tikrinimas.sh REDME.md >/dev/null || KODAS=$?
 #echo $KODAS
 if [[ "$KODAS" -eq 1 ]] ; then
-  echo "✅ Nurodyto katalogoo nera"
+  echo "✅ Nurodyto katalogo nera"
   PASS=$((PASS + 1))
 else
   echo "❌ Katalogo patikra nepavyko"
