@@ -8,6 +8,8 @@ jobs:
   testai:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
       - run: ./labukas-testas.sh
         working-directory: failai/nauja-praktika
   surinkimas:
