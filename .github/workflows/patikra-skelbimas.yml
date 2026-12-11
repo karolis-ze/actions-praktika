@@ -1,0 +1,10 @@
+name: Patikra skelbimas
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pradedu patikras
+        runs: pwd; ls -la;
+      - name: Patikros baigtos
