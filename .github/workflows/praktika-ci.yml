@@ -1,0 +1,22 @@
+---
+name: Patikra CI
+
+"on":
+  push:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: ./labukas-testas.sh
+        working-directory: failai/nauja-praktika
+  surinkimas:
+    runs-on: ubuntu-latest
+    needs: testai
+    steps:
+      - run: echo "Surinkimas atliktas"
+  diegimas:
+    runs-on: ubuntu-latest
+    needs: surinkimas
+    steps:
+      - run: echo "Diegimas atliktas"
