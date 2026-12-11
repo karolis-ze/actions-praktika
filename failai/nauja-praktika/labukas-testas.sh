@@ -1,23 +1,24 @@
 #!/usr/bin/env bash
 
 KODAS=0
+REZULTATAS=$(bash ./labukas.sh Aiste) || KODAS=$?
 
-./labukas.sh Aiste &>/dev/null || KODAS=$?
-
-if [[ "$KODAS" -eq 0 ]]; then
-	echo "✅  Testas su vardu pavyko"
+if [[ "$REZULTATAS" != "Labas, Aiste !" || "$KODAS" -ne 0 ]]; then
+    echo "❌  Testas su vardu nepavyko: gauta '$REZULTATAS' (kodas $KODAS)" >&2
+    exit 1
 else
-	echo "❌ Testas suargumentu nepavyko" >&2
-	exit 1
+    echo "✅ Testas su argumentu pavyko"
 fi
 
 KODAS=0
+REZULTATAS=$(bash ./labukas.sh 2>&1) || KODAS=$?
 
-./labukas.sh &>/dev/null || KODAS=$?
-
-if [[ "$KODAS" -eq 1 ]]; then
-        echo "✅ Testas be argumentu pavyko"
+if [[ "$REZULTATAS" != "Nurodyk varda" || "$KODAS" -ne 1 ]]; then
+    echo "❌  Testas be argumento nepavyko: gauta '$REZULTATAS' (kodas $KODAS)" >&2
+    exit 1
 else
-        echo "❌Testas beargumentu nepavyko" >&2
-        exit 1
+    echo "✅ Testas be argumento pavyko!"
 fi
+
+#echo "Pasisveikinimo testas pavyko"
+#exit 0
