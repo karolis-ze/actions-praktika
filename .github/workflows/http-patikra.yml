@@ -8,5 +8,5 @@ jobs:
       - name: Uzkrauna repositorija
         uses: actions/checkout@v6
       - name: Leidziam testa
-        run: ./http-status-testas.sh
+        run: .//http-skriptas-testas.sh
         working-directory: failai
