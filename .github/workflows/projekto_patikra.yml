@@ -1,4 +1,4 @@
-name: Projekto patikra
+name: Bash projektas
 on: push
 
 jobs:
