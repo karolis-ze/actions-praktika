@@ -1,0 +1,12 @@
+name: HTTP statuso patikra
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Uzkrauna repositorija
+        uses: actions/checkout@v6
+      - name: Leidziam testa
+        run: ./http-status-testas.sh
+        working-directory: failai
