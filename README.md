@@ -1,1 +1,2 @@
 Atnaujinimas
+Http statuso patikra

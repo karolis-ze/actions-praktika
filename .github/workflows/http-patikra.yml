@@ -1,7 +1,5 @@
-name: HTTP statuso patikra
-on:
-  push:
-  pull_request:
+name: HTTP statuso patikrinimas
+on: push
 
 jobs:
   testas:
