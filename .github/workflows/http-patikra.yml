@@ -1,4 +1,4 @@
-name: HTTP statuso patikra
+name: HTTP statuso patikrinimas
 on: push
 
 jobs:

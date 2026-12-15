@@ -8,24 +8,27 @@ KLAIDA=0
 # Tikrina kai statusas teisingas
 ./http-skriptas.sh 200 >/dev/null || KODAS=$?
 if [[ $KODAS -eq 0 ]]; then
-  echo "200 patikra pavyko"
+  echo "✅  200 patikra pavyko"
   PAVYKO=$((PAVYKO + 1))
 else
-  echo "200 patikra nepavyko"
+  echo "❌  200 patikra nepavyko"
   KLAIDA=$((KLAIDA + 1))
-  exit 1
 fi
 
+KODAS=0
 # Tikrina kai status neteisingas
 ./http-skriptas.sh 500 >/dev/null || KODAS=$?
 if [[ $KODAS -eq 1 ]]; then
-  echo "500 patikra pavyko"
+  echo "✅  500 patikra pavyko"
   PAVYKO=$((PAVYKO + 1))
 else
-  echo "500 patikra nepavyko: kodas $KODAS"
+  echo "❌  500 patikra nepavyko: kodas $KODAS"
   KLAIDA=$((KLAIDA + 1))
-  exit 1
 fi
 
 
 echo "Pavyko: $PAVYKO iš $((PAVYKO + $KLAIDA))"
+
+if [[ $KLAIDA -gt 0 ]]; then
+  exit 1
+fi
