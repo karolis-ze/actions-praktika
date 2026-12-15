@@ -1,0 +1,12 @@
+name: Vaisiu testas
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+      - name: Paleidziam vaisiu testa
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
