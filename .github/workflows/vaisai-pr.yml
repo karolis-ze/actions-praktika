@@ -1,4 +1,4 @@
-name: Vaisiu testas
+name: Vaisiu pr testas
 on: push
 
 jobs:
