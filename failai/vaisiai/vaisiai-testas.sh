@@ -7,6 +7,8 @@ FAIL=0
 OUT=$("$S" Obuolys Burokas)
 KODAS=$?
 
+#Tikrinam
+
 if [ "$OUT" == $'Pasirinktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
   echo "✅ Du vaisiai"
   PASS=$((PASS + 1))
