@@ -1,4 +1,4 @@
-name: CI patikros
+name: Vaisiu testas
 on: push
 
 jobs:
