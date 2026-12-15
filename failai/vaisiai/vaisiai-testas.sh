@@ -4,9 +4,9 @@ S=./vaisiai.sh
 PASS=0
 FAIL=0
 
+
 OUT=$("$S" Obuolys Burokas)
 KODAS=$?
-
 #Tikrinam
 
 if [ "$OUT" == $'Pasirinktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
@@ -32,7 +32,6 @@ fi
 
 echo "Kodas: $PASS / $((PASS + FAIL))"
 
-if [[ "$FAILL" -gt 0 ]]; then
+if [[ "$FAIL" -gt 0 ]]; then
 	exit 1
 fi
-exit 0
