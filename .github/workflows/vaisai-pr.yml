@@ -8,5 +8,5 @@ jobs:
       - name: Parsisiųsti repozitoriją
         uses: actions/checkout@v6
       - name: Paleidziam vaisiu testa
-        run: ./vaisiai/vaisiai-testas.sh
-        working-directory: failai
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
