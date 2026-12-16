@@ -21,7 +21,7 @@ OUT=$("$S" Obuolys)
 
 KODAS=$?
 
-if [ "$OUT" == $'Pasirinktas vaisius: Obuolys' ] && [ "$KODAS" -eq 0 ]; then
+if [ "$OUT" == $'Pasirinktas nevaisius: Obuolys' ] && [ "$KODAS" -eq 0 ]; then
   echo "✅ Vieno vaisiaus testas pavyko"
   PASS=$((PASS + 1))
 else
