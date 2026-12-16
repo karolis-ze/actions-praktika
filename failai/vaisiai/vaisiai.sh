@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
  
 for vaisius in "$@"; do
-    echo "Pasirinktas vaisiai: $vaisius"
+    echo "Pasirinktas vaisius: $vaisius"
 done
