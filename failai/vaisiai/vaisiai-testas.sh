@@ -10,7 +10,7 @@ KODAS=$?
 #Tikrinam
 
 if [ "$OUT" == $'Pasirinktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
-  echo "✅ Du vaisiai"
+  echo "✅ Dvieju vaisiu testas pavyko"
   PASS=$((PASS + 1))
 else
   echo "❌ Du vaisiai (kodas $KODAS): $OUT"
@@ -18,19 +18,20 @@ else
 fi
 
 OUT=$("$S" Obuolys)
+
 KODAS=$?
 
 if [ "$OUT" == $'Pasirinktas vaisius: Obuolys' ] && [ "$KODAS" -eq 0 ]; then
-  echo "  Vieno vaisiaus testas pavyko"
+  echo "✅ Vieno vaisiaus testas pavyko"
   PASS=$((PASS + 1))
 else
-  echo "  Dvieju vaisiu testas nepavyko (kodas $KODAS): $OUT"
+  echo "❌ Vieno vaisiaus testas nepavyko (kodas $KODAS): $OUT"
   FAIL=$((FAIL + 1))
 fi
 
 
 
-echo "Kodas: $PASS / $((PASS + FAIL))"
+echo "Pavyko: $PASS / $((PASS + FAIL))"
 
 if [[ "$FAIL" -gt 0 ]]; then
 	exit 1
